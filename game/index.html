@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starward Drift — Chart the Vela Reach</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="view" width="1280" height="720"></canvas>
+  <div id="hud-top">
+    <div class="hud-title">STARWARD DRIFT <span>· chart the Vela Reach</span></div>
+    <div class="hud-stats">
+      <div class="stat"><label>FUEL</label><div class="bar"><div id="fuel-bar"></div></div><b id="fuel-num">100</b></div>
+      <div class="stat"><label>ORE</label><b id="ore-num">0</b></div>
+      <div class="stat"><label>SURVEY</label><b id="survey-num">0 / 9</b></div>
+      <div class="stat"><label>SOL</label><b id="sol-num">1</b></div>
+      <div class="stat"><label>SCORE</label><b id="score-num">0</b></div>
+    </div>
+  </div>
+  <div id="hud-log">
+    <div class="log-head">SHIP'S LOG</div>
+    <ul id="log-list"></ul>
+  </div>
+  <div id="hud-target">
+    <div class="target-head">NAV TARGET</div>
+    <div id="target-name">—</div>
+    <div id="target-info">Click a site on the map to set a course.</div>
+  </div>
+  <div id="banner" class="hidden"></div>
+  <div id="hud-help">W / ↑ thrust &nbsp;·&nbsp; A D steer &nbsp;·&nbsp; S brake &nbsp;·&nbsp; E scan &nbsp;·&nbsp; click set course &nbsp;·&nbsp; M sound &nbsp;·&nbsp; R restart</div>
+  <div id="endcard" class="hidden">
+    <div id="end-title"></div>
+    <div id="end-text"></div>
+    <div class="end-hint">Press R to fly again</div>
+  </div>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
